@@ -1,0 +1,1 @@
+This is a agentic RAG project where I would be using pdf file to ingest into VectorDB and then an LLM to generate the results.
